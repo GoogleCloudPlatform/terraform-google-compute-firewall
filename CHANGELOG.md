@@ -20,6 +20,14 @@ and this project adheres to
 [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 This changelog is generated automatically based on [Conventional Commits](https://www.conventionalcommits.org/en/v1.0.0/).
 
+## 0.1.0 (2026-02-03)
+
+
+### Features
+
+* add blueprint metadata and outputs ([9484f65](https://github.com/GoogleCloudPlatform/terraform-google-compute-firewall/commit/9484f654de91a95ae09f6e6842522ef8eaaf0b86))
+* Initial commit of the terraform-google-compute-firewall module ([02296cf](https://github.com/GoogleCloudPlatform/terraform-google-compute-firewall/commit/02296cf6e1024c6badf8be73ec1df0b773ec1110))
+
 ## [0.1.0](https://github.com/terraform-google-modules/terraform-google-google_compute_firewall/releases/tag/v0.1.0) - 20XX-YY-ZZ
 
 ### Features
